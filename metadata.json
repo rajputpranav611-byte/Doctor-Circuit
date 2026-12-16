@@ -1,0 +1,6 @@
+{
+  "name": "Doctor Circuit",
+  "description": "Multimodal circuit troubleshooting co-pilot with Dr. Circuit. See it. Understand it. Fix it. Verify it.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

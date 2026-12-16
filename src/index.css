@@ -1,0 +1,206 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Doctor Circuit Core Brand Tokens */
+  --dc-ivory: #FFF5EB;
+  --dc-ivory-subtle: #FBF0E4;
+  --dc-ink: #241D22;
+  --dc-coral: #E85D50;
+  --dc-coral-hover: #D44C40;
+  --dc-rose: #F4D7CE;
+  --dc-rose-soft: #FAEBE6;
+  --dc-plum: #65565A;
+  --dc-surface: #FFFFFF;
+  --dc-border: #E9DDD7;
+
+  /* Technical Dark Workbench Tokens (always dark for contrast on circuit photos & code) */
+  --dc-bench-bg: #1B1519;
+  --dc-bench-surface: #241D22;
+  --dc-bench-elevated: #2E252B;
+  --dc-bench-border: #3D3238;
+  --dc-bench-ink: #F9F2EC;
+  --dc-bench-muted: #B6A6AC;
+
+  /* Functional Semantic Status Tokens */
+  --dc-verified: #1D7A49;
+  --dc-verified-bg: #E9F6EE;
+  --dc-verified-border: #BFE4CD;
+
+  --dc-warning: #A6600C;
+  --dc-warning-bg: #FDF4E4;
+  --dc-warning-border: #F2D7A7;
+
+  --dc-fault: #C4342B;
+  --dc-fault-bg: #FDECEA;
+  --dc-fault-border: #F4C0BA;
+
+  --dc-info: #2C5E8A;
+  --dc-info-bg: #ECF4FA;
+  --dc-info-border: #BDD8EE;
+
+  /* shadcn/ui Semantic Token Mapping */
+  --background: var(--dc-ivory);
+  --foreground: var(--dc-ink);
+  --card: var(--dc-surface);
+  --card-foreground: var(--dc-ink);
+  --popover: var(--dc-surface);
+  --popover-foreground: var(--dc-ink);
+  --primary: var(--dc-coral);
+  --primary-foreground: #FFFFFF;
+  --secondary: var(--dc-rose-soft);
+  --secondary-foreground: var(--dc-ink);
+  --muted: #F5EAE1;
+  --muted-foreground: var(--dc-plum);
+  --accent: var(--dc-rose);
+  --accent-foreground: var(--dc-ink);
+  --destructive: var(--dc-fault);
+  --destructive-foreground: #FFFFFF;
+  --border: var(--dc-border);
+  --input: var(--dc-border);
+  --ring: var(--dc-coral);
+  --radius: 1rem;
+}
+
+.dark {
+  --dc-ivory: #181316;
+  --dc-ivory-subtle: #201A1E;
+  --dc-ink: #FAF3EC;
+  --dc-coral: #EC6A5E;
+  --dc-coral-hover: #F37B70;
+  --dc-rose: #3B282A;
+  --dc-rose-soft: #2E2123;
+  --dc-plum: #B8A7AC;
+  --dc-surface: #231C20;
+  --dc-border: #362C31;
+
+  --dc-verified: #4ADE80;
+  --dc-verified-bg: #162E22;
+  --dc-verified-border: #25523B;
+
+  --dc-warning: #FBBF24;
+  --dc-warning-bg: #302413;
+  --dc-warning-border: #59411D;
+
+  --dc-fault: #F87171;
+  --dc-fault-bg: #35191A;
+  --dc-fault-border: #632A2B;
+
+  --dc-info: #7DD3FC;
+  --dc-info-bg: #172736;
+  --dc-info-border: #264461;
+
+  --background: var(--dc-ivory);
+  --foreground: var(--dc-ink);
+  --card: var(--dc-surface);
+  --card-foreground: var(--dc-ink);
+  --popover: var(--dc-surface);
+  --popover-foreground: var(--dc-ink);
+  --primary: var(--dc-coral);
+  --primary-foreground: #FFFFFF;
+  --secondary: var(--dc-rose-soft);
+  --secondary-foreground: var(--dc-ink);
+  --muted: #2B2328;
+  --muted-foreground: var(--dc-plum);
+  --accent: var(--dc-rose);
+  --accent-foreground: var(--dc-ink);
+  --border: var(--dc-border);
+  --input: var(--dc-border);
+}
+
+@theme inline {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+.dc-large-text {
+  font-size: 112%;
+}
+
+.dc-reduced-motion *,
+.dc-reduced-motion *::before,
+.dc-reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* CodeMirror workbench framing */
+.cm-editor {
+  font-family: var(--font-mono) !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+  border-radius: 0.75rem;
+}
+
+.cm-editor.cm-focused {
+  outline: 2px solid var(--dc-coral);
+  outline-offset: -1px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #241D22 !important;
+  }
+}

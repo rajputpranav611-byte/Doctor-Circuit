@@ -1,0 +1,21 @@
+{
+  "name": "Doctor Circuit",
+  "short_name": "Dr. Circuit",
+  "description": "Multimodal circuit troubleshooting co-pilot. See it. Understand it. Fix it. Verify it.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF5EB",
+  "theme_color": "#E85D50",
+  "icons": [
+    {
+      "src": "/assets/mascot/dr-circuit-favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/mascot/dr-circuit-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

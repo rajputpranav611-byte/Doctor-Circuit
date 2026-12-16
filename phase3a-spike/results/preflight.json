@@ -1,0 +1,25 @@
+{
+  "status": "BLOCKED_MISSING_CREDENTIALS",
+  "model": "@cf/google/gemma-4-26b-a4b-it",
+  "timestamp": "2026-12-15T17:44:51.074Z",
+  "missingEnvVars": [
+    "CLOUDFLARE_ACCOUNT_ID",
+    "CLOUDFLARE_API_TOKEN"
+  ],
+  "fixtureSource": "repo_demo_fallback_images",
+  "preparedPayloadBenchmarks": {
+    "1024px": {
+      "jpegBytes": 182460,
+      "base64Chars": 243280
+    },
+    "1280px": {
+      "jpegBytes": 236639,
+      "base64Chars": 315519
+    },
+    "1600px": {
+      "jpegBytes": 318936,
+      "base64Chars": 425248
+    }
+  },
+  "recommendation": "NO-GO (Blocked: configure Cloudflare credentials and run live tests)"
+}

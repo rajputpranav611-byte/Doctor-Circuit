@@ -1,0 +1,14 @@
+{
+  "name": "doctor-circuit-phase3a-spike",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Isolated Phase 3A live capability test harness for Cloudflare Workers AI @cf/google/gemma-4-26b-a4b-it",
+  "scripts": {
+    "test:schemas": "node --test schemas.test.mjs",
+    "run:spike": "node run-spike.mjs"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  }
+}
