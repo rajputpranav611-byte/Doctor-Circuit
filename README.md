@@ -16,6 +16,21 @@ Existing debugging workflows often require users to manually search documentatio
 
 Doctor Circuit brings circuit inspection and firmware analysis into one guided troubleshooting workflow.
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img width="380" alt="Solution Step 1" src="PASTE_YOUR_FIRST_SOLUTION_IMAGE_URL" />
+    </td>
+    <td align="center">
+      <img width="380" alt="Solution Step 2" src="PASTE_YOUR_SECOND_SOLUTION_IMAGE_URL" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Before / Input:</b> Short description here</sub></td>
+    <td align="center"><sub><b>After / Output:</b> Short description here</sub></td>
+  </tr>
+</table>
+
 Users can provide:
 - A photograph of their physical circuit.
 - Arduino source code.
@@ -25,6 +40,11 @@ Users can provide:
 The platform is designed to analyze this evidence and guide users toward understanding and fixing potential faults.
 
 ## ✨ Key Features
+
+<img width="1904" height="955" alt="Screenshot 2026-12-28 235322" src="https://github.com/user-attachments/assets/81e0c197-a44a-454b-bee3-b6b455110d61" />
+<img width="1900" height="959" alt="Screenshot 2026-12-28 235350" src="https://github.com/user-attachments/assets/dbfecf56-0763-4248-92a3-cd5498019eab" />
+<img width="1908" height="959" alt="Screenshot 2026-12-28 235424" src="https://github.com/user-attachments/assets/986b76ad-ae21-4dc2-a2c2-3229f693b8bf" />
+<img width="1903" height="957" alt="Screenshot 2026-12-28 235454" src="https://github.com/user-attachments/assets/70ea00e2-895e-4a81-8746-1b00841ed264" />
 
 - **Circuit Image Input:** Upload or capture a photograph of an electronics circuit.
 - **Arduino Code Editor:** Write, inspect, and edit Arduino firmware.
