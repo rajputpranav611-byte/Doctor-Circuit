@@ -19,15 +19,17 @@ Doctor Circuit brings circuit inspection and firmware analysis into one guided t
 <table align="center">
   <tr>
     <td align="center">
-      <img width="380" alt="Solution Step 1" src="PASTE_YOUR_FIRST_SOLUTION_IMAGE_URL" />
+      <img width="380" alt="Solution Step 1" src="<img width="1303" height="953" alt="Screenshot 2026-12-28 235257" src="https://github.com/user-attachments/assets/aec8b503-b595-4a1c-9bde-efef342590a5" />
+" />
     </td>
     <td align="center">
-      <img width="380" alt="Solution Step 2" src="PASTE_YOUR_SECOND_SOLUTION_IMAGE_URL" />
+      <img width="380" alt="Solution Step 2" src="<img width="389" height="856" alt="Screenshot 2026-12-28 235605" src="https://github.com/user-attachments/assets/d4306b8b-5170-4047-ab3c-5fbd744f525d" />
+" />
     </td>
   </tr>
   <tr>
-    <td align="center"><sub><b>Before / Input:</b> Short description here</sub></td>
-    <td align="center"><sub><b>After / Output:</b> Short description here</sub></td>
+    <td align="center"><sub><b>Web View:</b> Full desktop experience</sub></td>
+    <td align="center"><sub><b>Mobile View:</b> Fully responsive layout</sub></td>
   </tr>
 </table>
 
